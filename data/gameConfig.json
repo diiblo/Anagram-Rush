@@ -1,0 +1,7 @@
+{
+  "duration": 90,
+  "minWordLength": 3,
+  "letterCount": 10,
+  "bonusThreshold": 7,
+  "bonusPoints": 2
+}
